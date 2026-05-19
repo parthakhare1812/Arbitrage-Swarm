@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arbitrage Swarm</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <canvas id="marketCanvas"></canvas>
+
+    <div class="hud">
+
+        <div class="title">
+            ARBITRAGE SWARM
+        </div>
+
+        <div class="metrics">
+
+            <div class="metric">
+                <span class="label">AI AGENTS</span>
+                <span id="agentCount">0</span>
+            </div>
+
+            <div class="metric">
+                <span class="label">TRADES/sec</span>
+                <span id="tradeRate">0</span>
+            </div>
+
+            <div class="metric">
+                <span class="label">ARBITRAGE</span>
+                <span id="arbCount">0</span>
+            </div>
+
+            <div class="metric">
+                <span class="label">MARKET STATE</span>
+                <span id="marketState">STABLE</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

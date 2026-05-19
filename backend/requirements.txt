@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+networkx
+numpy
+pydantic
+groq
+sqlalchemy
+jinja2
+aiofiles
+python-multipart
